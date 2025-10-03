@@ -1,0 +1,122 @@
+/* Fonte elegante */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Quicksand:wght@400;600&display=swap');
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  margin: 0;
+  background-color: #f5f6f7; /* fundo bem claro */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Cabeçalho */
+.topo {
+  background: linear-gradient(135deg, #1b263b, #2c3e50); /* azul petróleo + grafite */
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.titulo-principal {
+  font-family: 'Playfair Display', serif;
+  font-size: 70px;
+  color: #e0e1dd;  /* branco suave */
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  margin: 0 18px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 18px;
+  color: #e0e1dd;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #4a90e2;  /* azul claro em hover */
+  border-bottom: 2px solid #4a90e2;
+}
+
+/* Seção destaque */
+.section.destaque {
+  text-align: center;
+  max-width: 850px;
+  margin: 70px auto;
+  padding: 50px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.section.destaque h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  color: #1b263b; /* azul petróleo escuro */
+  margin-bottom: 25px;
+}
+
+.section.destaque p {
+  font-size: 19px;
+  margin-bottom: 15px;
+  color: #444;
+}
+.dicas {
+  display: flex;
+  justify-content: center;  /* centraliza no meio */
+  align-items: stretch;
+  gap: 25px;
+  padding: 50px 20px;
+  flex-wrap: wrap; /* se a tela for pequena, quebra para baixo */
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  padding: 30px;
+  flex: 1 1 250px; /* cresce mas mantém mínimo de 250px */
+  max-width: 300px; /* limita largura */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.card h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: #1b263b; /* azul petróleo */
+  margin-bottom: 15px;
+}
+
+.card p {
+  font-size: 16px;
+  color: #444;
+}
+.btn-cartilha {
+  margin-top: 25px;
+  background: #1b263b; /* azul petróleo */
+  color: #ffffff;
+  border: none;
+  padding: 15px 40px;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-cartilha:hover {
+  background: #2c3e50; /* grafite */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+.conteiner {
+    text-align: center;
+}
